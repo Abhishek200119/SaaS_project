@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+td, th, span, p, div {
+  user-select: none;
+  cursor: default;
+}
